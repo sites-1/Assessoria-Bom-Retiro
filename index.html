@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assessoria Morato | Curadoria Premium Bom Retiro</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #121212;
+            --accent: #b8975a; /* Dourado Mate */
+            --bg-light: #faf9f6;
+            --text: #2c2c2c;
+            --white: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, .logo {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .container { width: 90%; max-width: 1100px; margin: auto; padding: 80px 0; }
+
+        /* Header */
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 15px 5%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(184, 151, 90, 0.2);
+        }
+
+        nav { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.3rem; color: var(--primary); }
+        .nav-links { list-style: none; display: flex; align-items: center; }
+        .nav-links li { margin-left: 25px; }
+        .nav-links a { text-decoration: none; color: var(--text); font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.3)), 
+                        url('https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+        }
+
+        .hero-content h1 { font-size: 3.5rem; margin-bottom: 20px; line-height: 1.1; }
+        .hero-content p { font-size: 1.1rem; max-width: 600px; margin: 0 auto 40px; font-weight: 300; }
+        
+        .cta-main {
+            background: var(--accent);
+            color: var(--white);
+            padding: 18px 45px;
+            text-decoration: none;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            transition: 0.4s;
+        }
+        .cta-main:hover { background: var(--primary); }
+
+        /* Seção Lives e Diferenciais */
+        .intro { background: var(--white); text-align: center; }
+        .intro h2 { font-size: 2.5rem; margin-bottom: 40px; }
+        .grid-features { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
+        .feature-item { padding: 40px; border: 1px solid #f0ede8; border-radius: 4px; }
+        .feature-item h3 { margin-bottom: 15px; color: var(--accent); font-style: italic; }
+
+        /* Seção logística e Pagamento */
+        .details { background: var(--primary); color: var(--white); }
+        .details h2 { color: var(--accent); font-size: 2rem; margin-bottom: 30px; }
+        .details-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; }
+        .details-box ul { list-style: none; margin-top: 20px; }
+        .details-box li { margin-bottom: 15px; padding-left: 25px; position: relative; }
+        .details-box li::before { content: '→'; position: absolute; left: 0; color: var(--accent); }
+
+        /* Galeria Minimalista */
+        .img-strip { display: flex; height: 350px; overflow: hidden; }
+        .img-strip div { flex: 1; background-size: cover; background-position: center; transition: 0.8s; border-right: 2px solid var(--white); }
+        .img-strip div:hover { flex: 2; }
+
+        /* Footer / Contato */
+        footer { background: var(--bg-light); text-align: center; padding: 100px 0; }
+        .whatsapp-btn {
+            display: inline-block;
+            background: #25d366;
+            color: #fff;
+            padding: 20px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 20px rgba(37, 211, 102, 0.2);
+        }
+        .copyright { font-size: 0.7rem; color: #999; text-transform: uppercase; letter-spacing: 2px; }
+
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 2.2rem; }
+            .details-grid { grid-template-columns: 1fr; }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">ASSESSORIA MORATO</div>
+            <ul class="nav-links">
+                <li><a href="#sobre">O Serviço</a></li>
+                <li><a href="#envios">Envios</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Sua Loja com o melhor do Bom Retiro</h1>
+            <p>Assessoria de compras exclusiva para lojistas. Curadoria de moda em tempo real, sem que você precise sair da sua cidade.</p>
+            <a href="https://wa.me/5511975258256" class="cta-main">Solicitar Assessoria</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="intro">
+        <div class="container">
+            <h2>Experiência de Compra Personalizada</h2>
+            <div class="grid-features">
+                <div class="feature-item">
+                    <h3>Lives em Tempo Real</h3>
+                    <p>Participação ativa via vídeo durante a escolha das peças. Você vê o caimento, a cor real e a qualidade do tecido no momento da compra.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Curadoria Especializada</h3>
+                    <p>Focamos no perfil do seu público-alvo, selecionando apenas o que é tendência e possui alto giro de estoque.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Logística Integrada</h3>
+                    <p>Cuidamos de tudo: da conferência das peças ao despacho seguro para o seu endereço.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="img-strip">
+        <div style="background-image: url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=600&q=80')"></div>
+        <div style="background-image: url('https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=600&q=80')"></div>
+        <div style="background-image: url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=600&q=80')"></div>
+    </div>
+
+    <section id="envios" class="details">
+        <div class="container">
+            <div class="details-grid">
+                <div class="details-box">
+                    <h2>Formas de Entrega</h2>
+                    <ul>
+                        <li><strong>Ônibus de Excursão:</strong> Entregamos diretamente no box do seu guia no Bom Retiro.</li>
+                        <li><strong>Correios:</strong> Envio via SEDEX ou PAC para todo o território nacional.</li>
+                        <li><strong>Presencial:</strong> Retirada programada em São Paulo.</li>
+                    </ul>
+                </div>
+                <div class="details-box">
+                    <h2>Pagamento e Segurança</h2>
+                    <p>Trabalhamos com total transparência para garantir a segurança do seu investimento:</p>
+                    <ul>
+                        <li>Pix e Transferências Bancárias.</li>
+                        <li>Link de Pagamento (Cartão de Crédito).</li>
+                        <li>Nota fiscal e comprovantes enviados via WhatsApp.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato">
+        <div class="container">
+            <h3>Pronta para renovar sua coleção?</h3>
+            <p style="margin-bottom: 30px; font-weight: 300;">Atendimento exclusivo para donas de lojas.</p>
+            
+            <a href="https://wa.me/5511975258256" class="whatsapp-btn" target="_blank">
+                Falar com Assessoria (11) 97525-8256
+            </a>
+            
+            <p class="copyright">Assessoria Morato &copy; 2024 | Bom Retiro - São Paulo</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.boxShadow = "0 5px 20px rgba(0,0,0,0.1)";
+            } else {
+                header.style.boxShadow = "none";
+            }
+        });
+    </script>
+</body>
+</html>
